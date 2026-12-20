@@ -2,7 +2,7 @@
 
 ### Unreleased
 
-* Updated kanata to [22ddbd0](https://github.com/jtroo/kanata/tree/22ddbd0)
+* Updated kanata to [9bb0c1f](https://github.com/jtroo/kanata/tree/9bb0c1f)
 * Added initial support for native compilation target ([#71](https://github.com/rszyma/vscode-kanata/pull/71))
 
 ### 0.15.23
